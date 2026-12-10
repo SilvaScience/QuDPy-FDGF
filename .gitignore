@@ -22,3 +22,29 @@ validation/results/data/gmres_eta_dense_*.npy
 
 # Local-only tests (consistency of validation/ with the example notebooks)
 tests/consistency/
+
+# Studio1 bootstrap, deployment snapshots, and generated audit output
+/.bootstrap/
+/CURRENT_ENVIRONMENT.json
+/PORTFOLIO_SWITCH_READINESS.json
+/SETUP_STATUS.txt
+/bootstrap.log
+/dependency-check.log
+/install-check.log
+/legacy-rename-20261016_desktop/
+/portfolio-adapter-smoke.log
+/portfolio-compatibility-audit.json
+/portfolio-env-fix.log
+/portfolio-grid-comparison.json
+/portfolio-grid-new.json
+/portfolio-grid-old.json
+/portfolio-migration-20261016_desktop/
+/portfolio-numerical-new.err
+/portfolio-numerical-new.json
+/portfolio-numerical-old.err
+/portfolio-numerical-old.json
+/portfolio-qsl-reference-tests.log
+/portfolio-software-20261112_desktop/
+/quickstart-results.log
+/test-results.log
+/workspace-relocation-preflight-20261016_desktop/
